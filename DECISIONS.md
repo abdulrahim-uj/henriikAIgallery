@@ -29,10 +29,10 @@ Newest first. Add an entry when a choice would be hard to work out from the code
 
 ## 2026-12-16: Install with Bun from `bun.lock`
 
-- **Why:** `npm install` fails on an `esbuild` version conflict. `bun.lock` ships with the project and
+- **Why:** `npm install` failed on an `esbuild` version conflict. `bun.lock` ships with the project and
   installs the exact versions it was built with, without editing `package.json`.
 - **Rejected:** `npm install --legacy-peer-deps`, which ignores the conflict and adds a second lockfile.
-- **Revisit:** once the `esbuild` version is corrected.
+- **Update, 2026-12-17:** `esbuild` was unused and has been removed, so `npm install` works. Bun stays the default so there is one lockfile.
 
 ## 2026-12-16: Run locally on port 3001, localhost only
 

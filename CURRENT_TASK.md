@@ -1,6 +1,6 @@
 # Current Task
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-17_
 
 ## Now
 
@@ -8,7 +8,10 @@ Nothing in progress.
 
 ## Last completed
 
-Made the inquiry form open a pre-filled email (`src/main.tsx`, `index.html`).
+Removed the unused packages and `src/App.tsx`, which also fixed `npm install`, and rewrote the README
+(`package.json`, `bun.lock`, `vite.config.ts`, `README.md`).
+
+Before that: Made the inquiry form open a pre-filled email (`src/main.tsx`, `index.html`).
 
 Before that: Fixed the hero photo being cut off on phones (`.hero-photo-frame` in `src/index.css`).
 
@@ -28,8 +31,6 @@ Before that: Analysed the source, installed it, ran it, checked it in a browser,
 Not started and not yet agreed. Details are under Known issues in `PROJECT_STATUS.md`.
 
 1. Confirm that `studio@henriklindqvist.no` is a real inbox. Inquiries go there.
-2. Make `npm install` work by raising `esbuild` to a version Vite 8 accepts, or removing it, then refresh `bun.lock`.
-3. Remove the unused dependencies and `src/App.tsx`, and correct the README.
-4. Add a social preview image.
+2. Add a social preview image.
 
 The code is on GitHub: https://github.com/abdulrahim-uj/henriikAIgallery (branch `main`).
