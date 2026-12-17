@@ -3,6 +3,8 @@
 A single-page portfolio for landscape and portrait photography, built with TypeScript, Bootstrap 5 and Vite.
 It is a static site: no server, database or API key.
 
+Live at https://henrik-lindqvist.netlify.app
+
 ## Run locally
 
 Needs Node.js 20.19 or later (or 22.12 or later).
@@ -21,6 +23,10 @@ npm run build
 ```
 
 The site is written to `dist/`. Use `npm run preview` to check it locally.
+
+## Deploy
+
+Netlify builds and publishes the `main` branch, so pushing to `main` updates the live site.
 
 More detail is in [PROJECT_STATUS.md](PROJECT_STATUS.md) and [DECISIONS.md](DECISIONS.md).
 

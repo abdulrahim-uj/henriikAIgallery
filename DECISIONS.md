@@ -2,6 +2,11 @@
 
 Newest first. Add an entry when a choice would be hard to work out from the code later.
 
+## 2026-12-17: Hosted on Netlify, deployed from GitHub
+
+- **Why:** chosen by the owner.
+- **How:** Netlify detected the build settings itself, so there is no `netlify.toml`. They are listed in `PROJECT_STATUS.md`.
+
 ## 2026-12-16: The inquiry form uses the visitor's email app
 
 - **Why:** chosen by the owner. It needs no server, account or API key.

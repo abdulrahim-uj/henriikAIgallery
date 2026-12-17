@@ -8,7 +8,9 @@ Nothing in progress.
 
 ## Last completed
 
-Removed the unused packages and `src/App.tsx`, which also fixed `npm install`, and rewrote the README
+Deployed the site to Netlify from GitHub: https://henrik-lindqvist.netlify.app (settings in `PROJECT_STATUS.md`).
+
+Before that: Removed the unused packages and `src/App.tsx`, which also fixed `npm install`, and rewrote the README
 (`package.json`, `bun.lock`, `vite.config.ts`, `README.md`).
 
 Before that: Made the inquiry form open a pre-filled email (`src/main.tsx`, `index.html`).
@@ -30,7 +32,7 @@ Before that: Analysed the source, installed it, ran it, checked it in a browser,
 
 Not started and not yet agreed. Details are under Known issues in `PROJECT_STATUS.md`.
 
-1. Confirm that `studio@henriklindqvist.no` is a real inbox. Inquiries go there.
+1. Confirm that `studio@henriklindqvist.no` is a real inbox. Inquiries from the live site go there.
 2. Add a social preview image.
 
 The code is on GitHub: https://github.com/abdulrahim-uj/henriikAIgallery (branch `main`).

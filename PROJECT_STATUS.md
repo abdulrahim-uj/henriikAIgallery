@@ -7,7 +7,7 @@ _Last updated: 2026-12-17_
 A single-page photography portfolio for "Henrik Lindqvist", exported from Google AI Studio.
 It is a static front end: no backend, no database, no API calls.
 
-**State: installs, typechecks, builds and runs.** Source changes since the export: the accent is green instead of yellow, the Send Inquiry button is red, the small line above the main heading is reworded, the header and browser tab have a logo, the hero photo fits on phones, the inquiry form opens a pre-filled email, and the unused packages and React stub are gone.
+**State: live at https://henrik-lindqvist.netlify.app.** Source changes since the export: the accent is green instead of yellow, the Send Inquiry button is red, the small line above the main heading is reworded, the header and browser tab have a logo, the hero photo fits on phones, the inquiry form opens a pre-filled email, and the unused packages and React stub are gone.
 
 ## How to run
 
@@ -27,6 +27,18 @@ npm run dev -- --port=3001 --strictPort --host=127.0.0.1         # port 3001, th
 | `npm run clean` | Delete `dist/` |
 
 No `GEMINI_API_KEY` or `.env.local` is needed.
+
+## Hosting
+
+Netlify project `henrik-lindqvist` (team: abdulrahim-uj's team), connected to the GitHub repository.
+These settings are in the Netlify dashboard, not in this repository.
+
+| Setting | Value |
+|---|---|
+| Branch | `main`; every push to it updates the live site |
+| Build command | `bun run build` |
+| Publish directory | `dist` |
+| Environment variables | None |
 
 ## How it is built
 
@@ -59,7 +71,9 @@ In headless Chrome against the dev server:
 On 2026-12-17, after the cleanup: a clean `npm install` works, the production build is byte-identical to the one before,
 and the filters, images, lightbox and print inquiry pre-fill work in that build in a browser.
 
-Not checked: other browsers, real phones, screen readers.
+The live site was checked the same way, at desktop and phone widths.
+
+Not checked: sending a real inquiry, other browsers, real phones, screen readers.
 There are no automated tests.
 
 ## Known issues
@@ -67,6 +81,10 @@ There are no automated tests.
 1. **The inquiry form depends on the visitor's email app.** It opens a pre-filled email to `studio@henriklindqvist.no`;
    nothing is sent until the visitor presses send. With no email app set up, they only get the address to write to.
    Whether that inbox exists has not been confirmed.
-2. **Minor:** no social preview image; Vite warns that `__dirname` in
+2. **Netlify adds a "Powered by Netlify" badge** in the bottom-right corner. On phones it covers a little of the hero photo.
+   It is not in this code.
+3. **The first Netlify build used a slightly newer bundler than `bun.lock` lists** (the live script matches a build with
+   Rolldown 1.5.1, not 1.5.0). The site works the same.
+4. **Minor:** no social preview image; Vite warns that `__dirname` in
    `vite.config.ts` will stop working in a future major version; fonts come from Google Fonts, so they need internet;
    `.env.example` is left over from AI Studio and nothing reads it.
